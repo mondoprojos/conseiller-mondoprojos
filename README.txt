@@ -1,25 +1,21 @@
-Conseiller Mondoprojos V46 — ajout Hisense C3 Ultra (test du 5 novembre 2026)
+Conseiller Mondoprojos V49 — AWOL Vision LuxVision (test du 13 décembre 2026)
 
-INSTALLATION : remplacer index.html et projecteurs_2026.json dans le dépôt GitHub par les deux fichiers de ce dossier.
-La page HTML utilise une base de données intégrée : les deux fichiers ont été synchronisés.
+Déploiement : remplacer index.html et projecteurs_2026.json dans le dépôt GitHub.
+45 modèles (V48 : 44). Les 44 anciennes fiches, pondérations et profils sont inchangés.
+Compteur et pied de page mis à jour en français, anglais et allemand.
 
-MODIFICATIONS : ajout du Hisense C3 Ultra. Les 41 anciennes fiches et les algorithmes, filtres, traductions et pondérations V45.1 sont conservés.
+Nouvelle fiche :
+- SDR 1 500 lumens estimés, iris Cinéma en Filmmaker sans EBL
+- Contraste natif 2 824:1 dans ce même réglage
+- Delta E SDR ColorChecker 2,66 dans ce même réglage, sans calibration
+- HDR 2 843 lumens estimés en IMAX, firmware Q1123, EBL actif par défaut
+- Contraste dynamique 17 790:1 avec EBL + iris Cinéma (réglage distinct : dérive colorimétrique)
+- Input lag 17,5 ms mesuré en 4K/60 Hz (pas 4K/120)
+- Rapport de projection 0,18:1, prix 5 999 € au moment du test
+- Piqué 3/5 et fluidité 5/5 : appréciations éditoriales non instrumentales
 
-VALEURS INTÉGRÉES — HISENSE C3 ULTRA :
-Luminosité SDR : 1 854 lumens (SDR calibré, sans iris ni traitement dynamique).
-Contraste natif : 1 070:1 (même configuration calibrée).
-Luminosité HDR : 2 713 lumens (mode Cinéma Jour HDR en sortie d'usine ; à ne pas confondre avec le SDR calibré).
-Contraste dynamique : 3 627:1 (adaptatif haut + scénario sans iris, rapport dynamique distinct du contraste natif).
-Delta E SDR : 0,63 (échelle des gris après calibrage, sans iris).
-Piqué : 4/5 (appréciation éditoriale déduite du test ; netteté bonne, en retrait des meilleures optiques).
-Fluidité : 2/5 (appréciation éditoriale déduite du test ; judder 24p HDMI nettement visible).
-Input lag : 9,5 ms (4K 60 Hz).
-Rapport de projection : 0,9 à 1,5:1.
-Prix public indicatif : 2 799 €.
-Photo : illustration de l'appareil extraite du test, URL hébergée sur Mondoprojos.
-Lien du test : https://www.mondoprojos.fr/2026/11/05/test-hisense-c3-ultra/
+Attention : les flux en lumens sont des estimations dérivées des luminances au centre de l'écran, pas des mesures normalisées ANSI/ISO. Les valeurs SDR et HDR correspondent à des modes différents.
 
-NOTE : les notes piqué/fluidité sont des évaluations éditoriales sur échelle 1–5, et non des mesures chiffrées publiées telles quelles. Les luminosités SDR et HDR proviennent de configurations différentes, explicitement décrites ci-dessus.
+Référence : https://www.mondoprojos.fr/2026/12/13/test-awol-luxvision-4k-120-hz/
 
-RETOUR ARRIÈRE : restaurer les fichiers de la V45.1 à partir de SAUVEGARDE_V45_1.zip fourni dans le pack.
-La sauvegarde historique V45 était également fournie par l'utilisateur.
+SAUVEGARDE_V48.zip reprend intégralement le pack V48 pour restauration.
